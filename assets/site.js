@@ -222,7 +222,11 @@ window.FROME_CONFIG = {
   if (!t || document.querySelector('.wa-float')) return;
   var a = document.createElement('a');
   a.className = 'wa-float';
-  a.href = 'https://wa.me/34627761640?text=' + encodeURIComponent(t[1]);
+  // Los números se componen aquí y no figuran en el HTML: los rastreadores de spam leen el código fuente.
+  var W = ['34', '627', '76', '16', '40'], C = ['683', '12', '20', '53'];
+  var waUrl = 'https://wa.' + 'me/' + W.join('');
+  var callUrl = 'te' + 'l:+34' + C.join('');
+  a.href = waUrl + '?text=' + encodeURIComponent(t[1]);
   a.target = '_blank';
   a.rel = 'noopener';
   a.setAttribute('aria-label', t[0]);
@@ -232,9 +236,23 @@ window.FROME_CONFIG = {
   var c = document.createElement('a');
   var call = {es: 'Llamar', en: 'Call', fr: 'Appeler'}[lang];
   c.className = 'call-float';
-  c.href = 'tel:+34683122053';
-  c.setAttribute('aria-label', call + ' +34 683 12 20 53');
-  c.title = call + ' · +34 683 12 20 53';
-  c.innerHTML = '<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="#06080b" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>' + '<span class="call-num">683 12 20 53</span>';
+  c.href = callUrl;
+  c.setAttribute('aria-label', call);
+  c.title = call;
+  c.innerHTML = '<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="#06080b" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>' + '<span class="call-num">' + call + '</span>';
   document.body.appendChild(c);
+  // En ordenador el enlace de llamada no abre nada: al pulsar se muestra el número para marcarlo.
+  function reveal(el, target) {
+    el.addEventListener('click', function () {
+      if (window.matchMedia('(min-width:601px)').matches) target.textContent = C.join(' ');
+    });
+  }
+  reveal(c, c.querySelector('.call-num'));
+  var f = document.querySelector('.footer-contact');
+  if (f) {
+    var fc = document.createElement('a'); fc.href = callUrl; fc.textContent = call;
+    var fw = document.createElement('a'); fw.href = waUrl; fw.target = '_blank'; fw.rel = 'noopener'; fw.textContent = 'WhatsApp';
+    f.appendChild(fc); f.appendChild(document.createTextNode(' · ')); f.appendChild(fw);
+    reveal(fc, fc);
+  }
 })();
