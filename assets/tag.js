@@ -13,7 +13,7 @@ function gtag(){dataLayer.push(arguments);}
   gtag('config', ID);
   var s = document.createElement('script');
   s.async = true;
-  s.src = 'https://www.googletagmanager.com/gtm.js?id=' + ID;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
   document.head.appendChild(s);
 
   if (saved) return;
@@ -42,4 +42,15 @@ function gtag(){dataLayer.push(arguments);}
     document.body.appendChild(b);
   }
   if (document.body) show(); else document.addEventListener('DOMContentLoaded', show);
+})();
+
+// Conversión de Google Ads: clic en WhatsApp o en el teléfono, y solicitud enviada.
+(function () {
+  var SEND_TO = 'AW-18599300685/IHTRCIXu3cAdEM2c66RF';
+  function conv() { gtag('event', 'conversion', {send_to: SEND_TO, value: 1.0, currency: 'EUR'}); }
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href^="https://wa.me/"], a[href^="tel:"]') : null;
+    if (a) conv();
+  }, true);
+  if (/\/(solicitud-recibida|request-received|demande-recue)\//.test(location.pathname)) conv();
 })();
