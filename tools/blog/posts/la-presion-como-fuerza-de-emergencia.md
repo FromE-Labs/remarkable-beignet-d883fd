@@ -4,6 +4,7 @@ subtitle: Por qué algunas estructuras solo revelan su capacidad real cuando des
 date: 2026-07-15
 original: https://www.linkedin.com/pulse/pressure-force-emergence-esmeralda-garc%C3%ADa-zl0je/
 original_title: Pressure as a Force of Emergence
+image: /assets/blog/la-presion-como-fuerza-de-emergencia.jpg
 description: No todo lo que se somete a presión se rompe. Algunas estructuras colapsan, otras se reorganizan y unas pocas revelan capacidades que habrían seguido invisibles.
 ---
 

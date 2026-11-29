@@ -3,6 +3,7 @@ title: Después de la frontera
 date: 2026-10-28
 original: https://www.linkedin.com/pulse/after-frontier-esmeralda-garc%C3%ADa-ubn0e/
 original_title: After the Frontier
+image: /assets/blog/despues-de-la-frontera.jpg
 description: La industria ha convertido la frontera en el destino. A mí me interesa lo que pasa después, cuando los modelos se quedan meses dentro de sistemas humanos.
 ---
 

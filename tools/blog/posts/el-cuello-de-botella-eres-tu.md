@@ -3,6 +3,7 @@ title: El cuello de botella eres tú
 date: 2026-07-21
 original: https://www.linkedin.com/pulse/bottleneck-you-esmeralda-garc%C3%ADa-nwmee/
 original_title: The Bottleneck Is You
+image: /assets/blog/el-cuello-de-botella-eres-tu.jpg
 description: La IA ha vuelto abundante la ejecución. Cuando algo se vuelve abundante, el valor no desaparece: se desplaza a lo que sigue siendo escaso.
 ---
 

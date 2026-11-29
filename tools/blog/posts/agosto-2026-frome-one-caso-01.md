@@ -4,6 +4,7 @@ subtitle: Cierre de la primera fase: adopción operativa acelerada.
 date: 2026-08-31
 original: https://www.linkedin.com/pulse/august-2026-frome-one-case-01-closing-first-phase-adoption-garc%C3%ADa-qjrie/
 original_title: August 2026 — FromE - One Case 01
+image: /assets/blog/agosto-2026-frome-one-caso-01.jpg
 description: En 90 horas de entrenamiento dirigido, un empresario pasó de 18,2 a 73,6 sobre 100 en índice operativo. Mediciones y conclusiones de la primera fase.
 ---
 

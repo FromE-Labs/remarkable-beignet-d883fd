@@ -3,6 +3,7 @@ title: ¿Y si la capacidad de gobernar la IA ya existe?
 date: 2026-10-20
 original: https://www.linkedin.com/pulse/what-capacity-govern-ai-already-exists-esmeralda-garc%C3%ADa-edvhe/
 original_title: What If the Capacity to Govern AI Already Exists?
+image: /assets/blog/y-si-la-capacidad-de-gobernar-la-ia-ya-existe.jpg
 description: Una capacidad que todavía depende de una persona no se puede instalar ni copiar. Eso no decide si funciona: decide que aún no sabemos reproducirla.
 ---
 

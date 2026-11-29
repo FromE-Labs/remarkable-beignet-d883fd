@@ -4,6 +4,7 @@ date: 2026-09-25
 original: https://www.linkedin.com/pulse/el-ensayo-cl%C3%ADnico-de-una-arquitectura-gobernanza-esmeralda-garc%C3%ADa-hfohe/
 original_title: El ensayo clínico de una arquitectura de gobernanza — Resultados
 original_lang: español
+image: /assets/blog/el-ensayo-clinico-de-una-arquitectura-de-gobernanza.jpg
 description: Experimento preregistrado, instrumentos congelados por hash, juez ciego y 910 sesiones. Control, placebo y From E. Incluidos los resultados desfavorables.
 ---
 

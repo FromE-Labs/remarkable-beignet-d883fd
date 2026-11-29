@@ -3,6 +3,7 @@ title: Debajo del juicio está el criterio
 date: 2026-07-25
 original: https://www.linkedin.com/pulse/beneath-judgment-lies-criterion-esmeralda-garc%C3%ADa-oi8we/
 original_title: Beneath judgment lies criterion
+image: /assets/blog/debajo-del-juicio-esta-el-criterio.jpg
 description: La IA no ha desplazado el valor hacia el juicio, sino un nivel más abajo, hacia el criterio: el proceso que produce el juicio y que casi nadie mira.
 ---
 
