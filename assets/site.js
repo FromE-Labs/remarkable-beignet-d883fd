@@ -256,3 +256,26 @@ window.FROME_CONFIG = {
     reveal(fc, fc);
   }
 })();
+
+// Suscripción a la newsletter (Brevo): se envía sin salir de la página.
+(function () {
+  document.querySelectorAll('form.sub-form').forEach(function (f) {
+    f.addEventListener('submit', function (e) {
+      if (!window.fetch || !window.FormData) return;
+      e.preventDefault();
+      var btn = f.querySelector('button'), msg = f.querySelector('.sub-msg');
+      btn.disabled = true;
+      fetch(f.action, {method: 'POST', body: new FormData(f), mode: 'no-cors'})
+        .then(function () {
+          msg.textContent = 'Revisa tu correo y confirma tu suscripción.';
+          f.querySelectorAll('input, button, label').forEach(function (el) { el.hidden = true; });
+          msg.hidden = false;
+        })
+        .catch(function () {
+          msg.textContent = 'No se ha podido enviar. Inténtalo de nuevo en un momento.';
+          msg.hidden = false;
+          btn.disabled = false;
+        });
+    });
+  });
+})();
