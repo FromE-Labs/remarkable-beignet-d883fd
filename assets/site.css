@@ -384,3 +384,9 @@ select{appearance:auto;-webkit-appearance:auto;background-image:none;text-overfl
 .post-card h3{margin:10px 0 8px;font-size:26px;letter-spacing:-.03em;line-height:1.15}
 .post-card p{margin:0;color:var(--muted)}
 @media (max-width:700px){.post-body{font-size:17.5px}.post-head{padding-top:56px}}
+.post-cover{max-width:1000px;margin:44px auto 0}
+.post-cover img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line)}
+.post-list{max-width:1000px}
+.post-card.has-img{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:30px;align-items:center;padding:20px}
+.post-card img{width:100%;height:auto;display:block;border-radius:10px}
+@media (max-width:760px){.post-card.has-img{grid-template-columns:1fr;gap:18px}}

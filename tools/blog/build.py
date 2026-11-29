@@ -23,8 +23,11 @@ def fecha(d):
     return f"{int(dd)} de {MESES[int(m) - 1]} de {y}"
 
 
-def head(title, desc, url, og_type="article", extra=""):
+def head(title, desc, url, og_type="article", extra="", image=""):
     t, d = html.escape(title), html.escape(desc)
+    if image:
+        extra += f'  <meta property="og:image" content="{BASE}{image}">\n  <meta name="twitter:card" content="summary_large_image">\n'
+
     return f"""<!doctype html>
 <html lang="es">
 <head>
@@ -72,7 +75,9 @@ for p in posts:
         lang = p.get("original_lang", "inglés")
         orig = (f'<p class="post-orig">Publicado originalmente en LinkedIn ({lang}): '
                 f'<a href="{p["original"]}" target="_blank" rel="noopener">{html.escape(p["original_title"])}</a></p>')
-    page = head(f"{p['title']} — Esmeralda García", p["description"], url, extra=extra) + body_open + f"""
+    cover = (f'<figure class="post-cover wrap"><img src="{p["image"]}" alt="{html.escape(p["title"])}" width="1600" height="900"></figure>'
+             if p.get("image") else "")
+    page = head(f"{p['title']} — Esmeralda García", p["description"], url, extra=extra, image=p.get("image", "")) + body_open + f"""
 
 <header class="post-head">
   <div class="wrap post-wrap">
@@ -83,6 +88,7 @@ for p in posts:
     {orig}
   </div>
 </header>
+{cover}
 
 <main>
 <article class="post">
@@ -97,10 +103,13 @@ for p in posts:
     d.mkdir(exist_ok=True)
     (d / "index.html").write_text(page)
 
-cards = "\n".join(f"""      <a class="post-card" href="/es/blog/{p['slug']}/">
+cards = "\n".join(f"""      <a class="post-card{' has-img' if p.get('image') else ''}" href="/es/blog/{p['slug']}/">
+        {f'<img src="{p["image"]}" alt="" width="1600" height="900" loading="lazy">' if p.get('image') else ''}
+        <div>
         <span class="k">{fecha(p['date'])}</span>
         <h3>{html.escape(p['title'])}</h3>
         <p>{html.escape(p['description'])}</p>
+        </div>
       </a>""" for p in posts)
 
 index = head("Blog — Esmeralda García · From E™ ONE",

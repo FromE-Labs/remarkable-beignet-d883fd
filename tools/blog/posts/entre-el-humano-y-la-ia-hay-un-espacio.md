@@ -4,6 +4,7 @@ subtitle: Se llama supervisión humana.
 date: 2026-11-29
 original: https://www.linkedin.com/pulse/between-human-machine-space-esmeralda-garc%C3%ADa-xeqpe/
 original_title: Between Human and Machine There Is a Space
+image: /assets/blog/entre-el-humano-y-la-ia-hay-un-espacio.jpg
 description: Entre el humano que decide y la máquina que ejecuta hay un espacio. Se llama supervisión humana, se puede poner a prueba y ya se ejerce.
 ---
 
