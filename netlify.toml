@@ -20,3 +20,10 @@
     X-Frame-Options = "DENY"
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
+
+# tools/ guarda el generador y los textos fuente del blog: no se sirve.
+[[redirects]]
+  from = "/tools/*"
+  to = "/es/"
+  status = 404
+  force = true

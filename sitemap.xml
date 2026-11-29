@@ -106,4 +106,10 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://frome-one.com/fr/formation-equipes/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://frome-one.com/es/formacion-equipos/"/>
   </url>
+  <url>
+    <loc>https://frome-one.com/es/blog/</loc>
+  </url>
+  <url>
+    <loc>https://frome-one.com/es/blog/entre-el-humano-y-la-ia-hay-un-espacio/</loc>
+  </url>
 </urlset>
