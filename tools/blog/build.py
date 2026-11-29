@@ -6,6 +6,11 @@ import markdown
 SRC = pathlib.Path(__file__).parent / "posts"
 SITE = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else str(pathlib.Path(__file__).resolve().parents[2]))
 BASE = "https://frome-one.com"
+# Brevo: URL «action» del formulario incrustado. Vacía mientras no exista el formulario:
+# entonces el bloque invita a suscribirse en LinkedIn.
+BREVO_ACTION = ""
+LINKEDIN_NL = "https://www.linkedin.com/newsletters/from-e%E2%84%A2-%E2%80%94-signal-transmission-7428477734185644032/"
+
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
          "septiembre", "octubre", "noviembre", "diciembre"]
 
@@ -21,6 +26,22 @@ footer = tpl[tpl.index("<footer>"):]
 def fecha(d):
     y, m, dd = d.split("-")
     return f"{int(dd)} de {MESES[int(m) - 1]} de {y}"
+
+
+def subscribe(cls=""):
+    intro = ('<div class="k">Newsletter</div><h3>Suscríbete</h3>'
+             '<p>Recibe cada artículo nuevo de <em>From E™ — Signal Transmission</em> en tu correo.</p>')
+    if BREVO_ACTION:
+        form = (f'<form class="sub-form" method="post" action="{BREVO_ACTION}" target="_blank">'
+                '<input type="email" name="EMAIL" placeholder="Tu email" required autocomplete="email">'
+                '<label class="sub-ok"><input type="checkbox" name="OPT_IN" value="1" required> '
+                'Acepto recibir la newsletter y la <a href="/es/privacidad/">política de privacidad</a>.</label>'
+                '<input type="text" name="email_address_check" value="" hidden>'
+                '<input type="hidden" name="locale" value="es">'
+                '<button class="btn" type="submit">Suscribirme</button></form>')
+    else:
+        form = f'<a class="btn" href="{LINKEDIN_NL}" target="_blank" rel="noopener">Suscribirme</a>'
+    return f'<div class="sub-box {cls}">{intro}{form}</div>'
 
 
 def head(title, desc, url, og_type="article", extra="", image=""):
@@ -75,7 +96,16 @@ for p in posts:
         lang = p.get("original_lang", "inglés")
         orig = (f'<p class="post-orig">Publicado originalmente en LinkedIn ({lang}): '
                 f'<a href="{p["original"]}" target="_blank" rel="noopener">{html.escape(p["original_title"])}</a></p>')
-    cover = (f'<figure class="post-cover wrap"><img src="{p["image"]}" alt="{html.escape(p["title"])}" width="1600" height="900"></figure>'
+    others = [o for o in posts if o["slug"] != p["slug"]]
+    more = ""
+    if others:
+        items = "".join(
+            f'<a class="side-item" href="/es/blog/{o["slug"]}/">'
+            + (f'<img src="{o["image"]}" alt="" loading="lazy">' if o.get("image") else "")
+            + f'<span><small>{fecha(o["date"])}</small>{html.escape(o["title"])}</span></a>'
+            for o in others)
+        more = f'<div class="side-more"><div class="k">Más artículos</div>{items}</div>'
+    cover = (f'<figure class="wrap post-cover"><img src="{p["image"]}" alt="{html.escape(p["title"])}" width="1600" height="900"></figure>'
              if p.get("image") else "")
     page = head(f"{p['title']} — Esmeralda García", p["description"], url, extra=extra, image=p.get("image", "")) + body_open + f"""
 
@@ -90,12 +120,16 @@ for p in posts:
 </header>
 {cover}
 
-<main>
-<article class="post">
-  <div class="wrap post-wrap post-body">
+<main class="post">
+  <div class="wrap post-layout">
+    <article class="post-body">
 {p['html']}
+    </article>
+    <aside class="post-aside">
+      {subscribe()}
+      {more}
+    </aside>
   </div>
-</article>
 </main>
 
 """ + footer
@@ -116,7 +150,7 @@ index = head("Blog — Esmeralda García · From E™ ONE",
              "Artículos de Esmeralda García sobre supervisión humana, entrenamiento a humanos y coadaptación con modelos de frontera.",
              f"{BASE}/es/blog/", og_type="website") + body_open + f"""
 
-<header class="hero">
+<header class="hero blog-hero">
   <div class="wrap">
     <div class="eyebrow">From E™ ONE · Blog</div>
     <h1>Blog.</h1>
@@ -126,11 +160,12 @@ index = head("Blog — Esmeralda García · From E™ ONE",
 </header>
 
 <main>
-<section>
-  <div class="wrap">
+<section class="blog-list">
+  <div class="wrap blog-grid">
     <div class="post-list">
 {cards}
     </div>
+    <aside class="post-aside">{subscribe()}</aside>
   </div>
 </section>
 </main>
