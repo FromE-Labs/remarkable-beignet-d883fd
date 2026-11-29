@@ -4,6 +4,7 @@ subtitle: Un caso longitudinal de coadaptación humano–modelo, dirigido, pertu
 date: 2026-08-17
 original: https://www.linkedin.com/pulse/coadaptation-essay-02-measuring-esmeralda-garc%C3%ADa-xjjce/
 original_title: "Coadaptation · Essay 02: Measuring a Coadaptation"
+image: /assets/blog/coadaptacion-ensayo-02-medir-una-coadaptacion.jpg
 description: La coadaptación no se demuestra narrando una trayectoria, sino dejándola instrumentada. Diecisiete días de un caso dirigido, perturbado y medido.
 ---
 

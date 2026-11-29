@@ -4,6 +4,7 @@ subtitle: Cómo se vuelve operativo el criterio profesional en los sistemas huma
 date: 2026-08-13
 original: https://www.linkedin.com/pulse/making-criterion-transferable-esmeralda-garc%C3%ADa-bssce/
 original_title: Making Criterion Transferable
+image: /assets/blog/hacer-transferible-el-criterio.jpg
 description: La intención se puede explicar. El criterio tiene que sobrevivir a la ejecución. Doce días de entrenamiento dirigido con un empresario sin experiencia previa en IA.
 ---
 
