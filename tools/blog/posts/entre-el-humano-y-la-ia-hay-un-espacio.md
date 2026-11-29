@@ -1,5 +1,5 @@
 ---
-title: Entre el humano y la máquina hay un espacio
+title: Entre el humano y la IA hay un espacio
 subtitle: Se llama supervisión humana.
 date: 2026-11-29
 original: https://www.linkedin.com/pulse/between-human-machine-space-esmeralda-garc%C3%ADa-xeqpe/
@@ -88,6 +88,6 @@ Para estudiar cómo cambia el criterio de quien supervisa hace falta un registro
 
 **Lo que es propuesta:** la prueba y la medición de la deriva. Ninguna la ha realizado todavía un tercero.
 
-> Entre el humano y la máquina hay un espacio. Se llama supervisión humana. Se puede poner a prueba, y ya se ejerce.
+> Entre el humano y la IA hay un espacio. Se llama supervisión humana. Se puede poner a prueba, y ya se ejerce.
 
 Preprint: *The Overseer Is Also a Variable: Testing Competence and Measuring Drift in Human Oversight of Frontier AI Models*. [https://doi.org/10.5281/zenodo.24636620](https://doi.org/10.5281/zenodo.24636620)
