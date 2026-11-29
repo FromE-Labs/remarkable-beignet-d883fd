@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="es">
+<head>
+<script src="/assets/tag.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="La intención se puede explicar. El criterio tiene que sobrevivir a la ejecución. Doce días de entrenamiento dirigido con un empresario sin experiencia previa en IA.">
+  <title>Hacer transferible el criterio — Esmeralda García</title>
+  <link rel="canonical" href="https://frome-one.com/es/blog/hacer-transferible-el-criterio/">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:url" content="https://frome-one.com/es/blog/hacer-transferible-el-criterio/">
+  <meta property="og:title" content="Hacer transferible el criterio — Esmeralda García">
+  <meta property="og:description" content="La intención se puede explicar. El criterio tiene que sobrevivir a la ejecución. Doce días de entrenamiento dirigido con un empresario sin experiencia previa en IA.">
+  <meta property="article:published_time" content="2026-08-13">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Hacer transferible el criterio", "description": "La intención se puede explicar. El criterio tiene que sobrevivir a la ejecución. Doce días de entrenamiento dirigido con un empresario sin experiencia previa en IA.", "datePublished": "2026-08-13", "inLanguage": "es", "url": "https://frome-one.com/es/blog/hacer-transferible-el-criterio/", "author": {"@type": "Person", "name": "Esmeralda García", "sameAs": ["https://orcid.org/0009-0006-4076-0663"]}, "isBasedOn": "https://www.linkedin.com/pulse/making-criterion-transferable-esmeralda-garc%C3%ADa-bssce/"}</script>
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body data-i18n="{&quot;articlesPending&quot;: &quot;Selección de artículos en preparación&quot;}">
+<div class="credbar" aria-label="Publicaciones, preprints y artículos sobre IA">
+  <div class="wrap credbar-inner">
+    <span class="lead-in">Publicaciones, preprints y artículos sobre IA</span>
+    <div class="dd">
+      <button type="button" class="dd-btn" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2.5L18.5 9H14V4.5zM8 13h8v1.6H8V13zm0 3.2h8v1.6H8v-1.6zM8 9.8h3v1.6H8V9.8z"/></svg>Publicaciones <span class="caret">▾</span></button>
+      <div class="dd-menu" role="menu">
+        <a role="menuitem" class="primary" data-link="zenodo" target="_blank" rel="noopener">Zenodo<small>Preprints, datos y registros científicos</small></a>
+        <div class="dd-sep"></div>
+        <a role="menuitem" data-link="orcid" target="_blank" rel="noopener">ORCID<small>0009-0006-4076-0663</small></a>
+      </div>
+    </div>
+    <div class="dd">
+      <button type="button" class="dd-btn" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn <span class="caret">▾</span></button>
+      <div class="dd-menu" role="menu">
+        <a role="menuitem" class="primary" data-link="linkedin" target="_blank" rel="noopener">Perfil profesional<small>Esmeralda García</small></a>
+        <div class="dd-sep"></div>
+        <div class="dd-head">Artículos destacados</div>
+        <div data-articles></div>
+        <div class="dd-sep"></div>
+        <a role="menuitem" data-link="linkedin-articles" target="_blank" rel="noopener">Todos los artículos</a>
+      </div>
+    </div>
+  </div>
+</div>
+<nav aria-label="Navegación principal">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/es/">From<span>E</span>™ <strong style="font-weight:780;letter-spacing:.02em">ONE</strong></a>
+    <div class="navlinks" id="primary-menu">
+      <div class="dd nav-dd">
+        <button type="button" class="dd-btn" aria-haspopup="true" aria-expanded="false">From E™ ONE <span class="caret">▾</span></button>
+        <div class="dd-menu" role="menu">
+          <a role="menuitem" href="/es/#principio">Principio</a>
+          <a role="menuitem" href="/es/#perfil">Para quién</a>
+          <a role="menuitem" href="/es/#capacidades">Capacidades</a>
+          <a role="menuitem" href="/es/#direccion">Dirección</a>
+        </div>
+      </div>
+      <a href="/es/agentes-de-frontera/">Agentes de Frontera</a>
+      <a href="/es/skills/">Skills</a>
+      <a href="/es/consultoria/">Intervención</a>
+      <a href="/es/formacion-equipos/">Formación para equipos</a>
+      <a href="/es/blog/" aria-current="page">Blog</a>
+      <a href="/es/#arquitecta">Arquitecta</a>
+      <div class="lang-switch">
+        <button type="button" class="lang-btn" aria-haspopup="true" aria-expanded="false" aria-label="Seleccionar idioma">🌐 ES ▾</button>
+        <div class="lang-menu" role="menu" hidden>
+          <a role="menuitem" data-lang="es" hreflang="es" lang="es" href="/es/blog/" aria-current="true">ES — Español</a>
+          <a role="menuitem" data-lang="en" hreflang="en" lang="en" href="/en/">EN — English</a>
+          <a role="menuitem" data-lang="fr" hreflang="fr" lang="fr" href="/fr/">FR — Français</a>
+        </div>
+      </div>
+    </div>
+    <div class="nav-actions">
+      <a class="btn btn-reserve" href="/es/consultoria/#reservar">Reservar</a>
+      <a class="btn secondary btn-access" href="/es/#acceso">Acceso privado</a>
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="post-head">
+  <div class="wrap post-wrap">
+    <a class="post-back" href="/es/blog/">← Blog</a>
+    <div class="eyebrow">13 de agosto de 2026 · Esmeralda García</div>
+    <h1 class="post-title">Hacer transferible el criterio</h1>
+    <p class="post-sub">Cómo se vuelve operativo el criterio profesional en los sistemas humano–IA.</p>
+    <p class="post-orig">Publicado originalmente en LinkedIn (inglés): <a href="https://www.linkedin.com/pulse/making-criterion-transferable-esmeralda-garc%C3%ADa-bssce/" target="_blank" rel="noopener">Making Criterion Transferable</a></p>
+  </div>
+</header>
+
+
+<main class="post">
+  <div class="wrap post-layout">
+    <article class="post-body">
+<p>El conocimiento se puede documentar.</p>
+<p>Procesos, procedimientos, datos, instrucciones, ejemplos, protocolos.</p>
+<p>El criterio es otra cosa.</p>
+<p>Un profesional con experiencia puede detectar que una respuesta aparentemente correcta no funciona. Puede saber qué hay que comprobar siempre, qué elemento tiene prioridad sobre otro, cuándo está realmente terminada una tarea o qué decisión no debería delegarse aunque técnicamente se pudiera.</p>
+<p>Gran parte de esa estructura nunca se escribe.</p>
+<p>Cuando intentamos transferirla a un sistema de IA, solemos convertirla en lenguaje:</p>
+<p><em>Sé riguroso.</em></p>
+<p><em>No exageres.</em></p>
+<p><em>Mantén el contexto.</em></p>
+<p><em>No pierdas el objetivo.</em></p>
+<p><em>Verifica el resultado.</em></p>
+<p>Todas esas frases pueden ser correctas.</p>
+<p>Pero una intención no contiene necesariamente la estructura que produjo el criterio.</p>
+<p>Ese es el problema.</p>
+<p><strong>La intención se puede explicar. El criterio tiene que sobrevivir a la ejecución.</strong></p>
+<h2>El punto de partida</h2>
+<p>El 1 de agosto empecé un programa individual intensivo de un mes con el director de una empresa.</p>
+<p>Su objetivo inicial era convencional: usar la IA para mejorar procesos reales del negocio.</p>
+<p>Su experiencia previa era prácticamente nula.</p>
+<p>Los registros históricos recuperables muestran dos interacciones con un modelo conversacional en 2024 y ningún uso habitual después. No empezaba con una biblioteca de prompts, ni con experiencia técnica, ni con una metodología previa para trabajar con IA.</p>
+<p>Su forma de trabajar era esencialmente analógica.</p>
+<p>Doce días de trabajo intensivo después, el estado operativo es completamente distinto.</p>
+<p>Ya no estamos observando solo a alguien que hace mejores preguntas.</p>
+<p>Empieza a:</p>
+<ul>
+<li>estructurar problemas;</li>
+<li>mantener objetivos en procesos más largos;</li>
+<li>trabajar con restricciones;</li>
+<li>detectar desviaciones;</li>
+<li>cuestionar resultados;</li>
+<li>validar la ejecución;</li>
+<li>usar herramientas que no conocía;</li>
+<li>resolver incidencias;</li>
+<li>y dirigir partes cada vez mayores del proceso sin necesitar instrucciones paso a paso.</li>
+</ul>
+<p>Ha trabajado con investigación en fuentes abiertas, análisis de negocio, scraping, Python, transformación de datos, archivos, agentes, campañas en varias fases, contexto, memoria, instrucciones persistentes y generación de documentos.</p>
+<p>La lista de herramientas es secundaria.</p>
+<p>Porque <strong>ninguna de ellas es lo que estoy enseñando.</strong></p>
+<h2>No aprende memorizando</h2>
+<p>No le estoy enseñando una colección de prompts.</p>
+<p>Tampoco procedimientos que tenga que repetir hasta recordarlos.</p>
+<p>Cuando aparece un problema, trabajamos el razonamiento que hay debajo.</p>
+<p>Si el modelo falla, la pregunta no es solo:</p>
+<p><strong>¿Qué escribo ahora para corregirlo?</strong></p>
+<p>La pregunta es:</p>
+<p><strong>¿Por qué ha pasado esto?</strong></p>
+<ul>
+<li>¿Qué objetivo ha perdido?</li>
+<li>¿Qué jerarquía ha interpretado mal?</li>
+<li>¿Qué restricción ha dejado de mantener?</li>
+<li>¿Qué información ha supuesto?</li>
+<li>¿Dónde empezó la deriva?</li>
+<li>¿Por qué una respuesta plausible no era válida?</li>
+<li>¿Qué parte de la instrucción permitió la interpretación equivocada?</li>
+<li>¿Cómo se puede verificar el resultado?</li>
+<li>¿Y cuál es la intervención mínima necesaria para recuperar el proceso?</li>
+</ul>
+<p>Eso produce otro tipo de aprendizaje.</p>
+<p>Una frase memorizada sirve para una situación concreta.</p>
+<p><strong>Un principio entendido se puede aplicar a situaciones que todavía no han ocurrido.</strong></p>
+<p>Por eso es posible pasar de la investigación de negocio al scraping, del scraping a Python y de ahí a los agentes o a la gestión del contexto sin empezar cognitivamente desde cero cada vez.</p>
+<p>La herramienta cambia.</p>
+<p>La estructura de razonamiento se mantiene.</p>
+<p>La competencia transversal es:</p>
+<p><strong>cómo abordar, con IA, algo que todavía no sabes hacer.</strong></p>
+<h2>Dirección en tiempo real</h2>
+<p>Mi papel dentro del proceso es muy concreto.</p>
+<p><strong>Dirigirle. Explicar. Dejarle ejecutar. Intervenir exactamente en el punto en que hay que recuperar el modelo.</strong></p>
+<p>Trabajamos con dos pantallas.</p>
+<p>Él controla su sistema.</p>
+<p>Yo observo el proceso desde el mío.</p>
+<p>Él escribe.</p>
+<p>Él ejecuta.</p>
+<p>Él maneja las herramientas.</p>
+<p>Él toma las decisiones.</p>
+<p>Yo no hago el trabajo por él.</p>
+<p>Intervengo cuando el sistema empieza a desviarse y él todavía no tiene criterio suficiente para identificarlo o recuperarlo por sí mismo.</p>
+<p>Y con los modelos eso pasa constantemente.</p>
+<ul>
+<li>Pueden perder una condición establecida varios pasos antes.</li>
+<li>Pueden introducir una interpretación que nadie ha pedido.</li>
+<li>Pueden alucinar.</li>
+<li>Pueden conservar la coherencia formal mientras pierden la coherencia con el objetivo real.</li>
+<li>Pueden ampliar una tarea hasta convertirla en otra.</li>
+<li>Pueden pedir información que no necesitan.</li>
+<li>Pueden producir código perfectamente plausible que falla al ejecutarse.</li>
+<li>Pueden defender una respuesta incorrecta con bastante seguridad.</li>
+</ul>
+<p>Mi trabajo es detectar esa desviación mientras ocurre.</p>
+<p>No espero necesariamente al resultado final.</p>
+<p><strong>La corrección se produce durante el proceso.</strong></p>
+<p>La intervención tiene que ser precisa.</p>
+<p>Si resolviera yo la tarea, estaría demostrando mi propia capacidad.</p>
+<p>Si corrigiera cada operación continuamente, crearía dependencia.</p>
+<p>Busco otra cosa:</p>
+<p><strong>que cada error se convierta en razonamiento disponible de inmediato para la siguiente situación.</strong></p>
+<h2>Comprimir la curva de aprendizaje</h2>
+<p>Normalmente, una persona necesita encontrarse muchas veces con los mismos tipos de fallo antes de aprender a reconocerlos.</p>
+<p>La deriva. La alucinación. La pérdida de contexto. Una instrucción ambigua. Una mala elección de herramienta. Una respuesta que parece correcta pero no se puede verificar. Una estrategia que lleva a un callejón sin salida.</p>
+<p>En un aprendizaje completamente autónomo, la persona tiene que vivir el fallo, darse cuenta de que existe, entender qué lo causó y descubrir cómo resolverlo.</p>
+<p>Aquí, la exposición al problema se mantiene.</p>
+<p>Lo que comprimimos es el tiempo necesario para <strong>interpretarlo correctamente</strong>.</p>
+<p>Cuando aparece un fallo que él todavía no sabe identificar, yo ya lo estoy viendo.</p>
+<p>Lo señalo.</p>
+<p>Lo explico.</p>
+<p>Recuperamos el modelo.</p>
+<p>Y seguimos.</p>
+<p>La secuencia se comprime:</p>
+<p><strong>error → detección → explicación → corrección → nueva ejecución.</strong></p>
+<p>Una y otra vez.</p>
+<p>Eso aumenta de forma radical la densidad de aprendizaje de cada hora de trabajo.</p>
+<p>No eliminamos el error.</p>
+<p><strong>Lo convertimos en información operativa en tiempo real.</strong></p>
+<p>Es una de las razones por las que la curva de aprendizaje puede contraerse de forma tan brusca.</p>
+<h2>Las instrucciones también cambian</h2>
+<p>Hay otro fenómeno que estamos observando.</p>
+<p>Al principio, las explicaciones al modelo son largas.</p>
+<p>Y tienen que serlo.</p>
+<p>El sistema todavía tiene muy poca información sobre cómo opera esa persona.</p>
+<p>Hay que explicitar muchas variables: el objetivo, el contexto, las prioridades, las restricciones, los criterios de validación, los límites, el método de trabajo y las decisiones que tienen que mantenerse estables.</p>
+<p>Después empieza a pasar algo.</p>
+<p>Las instrucciones se acortan.</p>
+<p>Primero desaparecen las explicaciones redundantes.</p>
+<p>Luego ciertas restricciones ya no hace falta repetirlas.</p>
+<p>Más adelante, una operación que al principio exigía varios párrafos se puede iniciar con unas pocas líneas.</p>
+<p>Y cuando la interacción está lo bastante estabilizada, algunas instrucciones se convierten casi en <strong>órdenes</strong>.</p>
+<p>No porque la tarea se haya simplificado.</p>
+<p>Ni porque el modelo se haya reentrenado con esa persona.</p>
+<p>No afirmo ninguna modificación de pesos ni aprendizaje paramétrico individual.</p>
+<p>Lo que podemos observar es algo más concreto:</p>
+<p><strong>el sistema dispone progresivamente de más contexto, memoria e instrucciones acumuladas con las que reconstruir cómo opera ese usuario.</strong></p>
+<p>Empieza a reconocer regularidades.</p>
+<p>Qué espera. Qué no acepta. Qué suele verificar. Cuándo una respuesta necesita más profundidad. Qué decisiones tiende a mantener. Qué tipos de desviación suele corregir.</p>
+<p>La cantidad de información explícita necesaria para producir un comportamiento compatible con ese criterio disminuye.</p>
+<p>Eso se puede medir.</p>
+<h2>Por qué el razonamiento también le importa a la IA</h2>
+<p>La forma en que aprende el humano afecta directamente a la calidad de la interacción.</p>
+<p>Si una persona corrige cada tarea de una manera, cambia de criterio constantemente o simplemente sustituye una frase por otra sin entender la causa del error, el sistema recibe señales mucho más ambiguas.</p>
+<p>Cuando el humano empieza a operar con principios coherentes, ocurre lo contrario.</p>
+<p>Aparecen patrones recurrentes: objetivos mejor definidos, jerarquías estables, límites reconocibles, criterios de validación, patrones de corrección coherentes y relaciones más claras entre problema, decisión y resultado.</p>
+<p>Para un sistema de IA contextual, esa coherencia tiene muchísimo valor.</p>
+<p>No porque «entienda» a la persona en un sentido humano.</p>
+<p>Sino porque hay menos ambigüedad que resolver en cada nueva interacción.</p>
+<p>El humano aprende a dirigir mejor el sistema.</p>
+<p>El sistema puede aprovechar mejor la estructura acumulada de ese humano.</p>
+<p>Y la cooperación se vuelve progresivamente más eficiente.</p>
+<p>Tenemos entonces dos procesos simultáneos:</p>
+<p><strong>reducción de la curva de aprendizaje humana</strong></p>
+<p>y</p>
+<p><strong>reducción de la carga de instrucciones necesaria para coordinar al humano y a la IA.</strong></p>
+<h2>Cambia la posición del humano</h2>
+<p>Probablemente sea el cambio operativo más importante.</p>
+<p>Al principio, el usuario está delante de la IA.</p>
+<p>Pregunta. Espera. Evalúa la respuesta. Vuelve a preguntar.</p>
+<p>Cuando el control empieza a desarrollarse, la posición cambia.</p>
+<p>El usuario ya no espera a que el modelo «sepa».</p>
+<p>Empieza a dirigir un proceso.</p>
+<p>El sistema puede investigar, proponer, estructurar, calcular, generar, transformar o ejecutar partes del trabajo.</p>
+<p>Pero el humano conserva:</p>
+<p><strong>objetivo, criterio, dirección, decisión y validación.</strong></p>
+<p>El humano no necesita saber de antemano cómo ejecutar cada operación técnica.</p>
+<p>Necesita saber dirigir el sistema hasta que produzca un resultado que se pueda verificar.</p>
+<p>Esa es la diferencia fundamental entre <strong>usar la IA</strong> y <strong>operar sobre la IA</strong>.</p>
+<h2>Intención y criterio no son lo mismo</h2>
+<p>El criterio profesional no es solo contenido.</p>
+<p>Es una estructura de decisión.</p>
+<p>Contiene, entre otras cosas:</p>
+<ul>
+<li>qué tiene prioridad;</li>
+<li>qué se puede sacrificar;</li>
+<li>qué tiene que permanecer;</li>
+<li>qué resultado es aceptable;</li>
+<li>qué hay que verificar siempre;</li>
+<li>qué no debe ocurrir nunca;</li>
+<li>qué excepción cambia la regla;</li>
+<li>y cuándo se puede dar una tarea por terminada.</li>
+</ul>
+<p>Cuando intentamos convertir todo eso en una frase, se pierde parte de la estructura.</p>
+<p>En el trabajo longitudinal que estoy haciendo, cuatro pérdidas aparecen como especialmente importantes:</p>
+<p><strong>JERARQUÍA.</strong> Qué pesa más que qué.</p>
+<p><strong>PROPÓSITO.</strong> Para qué sirve realmente la operación.</p>
+<p><strong>VALIDACIÓN.</strong> Qué tiene que ocurrir antes de que el resultado pueda considerarse utilizable.</p>
+<p><strong>LÍMITE.</strong> Qué no debe ocurrir aunque todo lo demás parezca correcto.</p>
+<p>Si esas dimensiones desaparecen, la IA recibe una preferencia.</p>
+<p>No un límite.</p>
+<p>Por eso «sé más específico» es un consejo insuficiente.</p>
+<p>El problema no siempre es la cantidad de información.</p>
+<p>Puedes añadir cuatro párrafos más y seguir transmitiendo solo una intención.</p>
+<h2>Qué hace que una regla se sostenga</h2>
+<p>A partir de los registros longitudinales, estoy formalizando qué separa una regla que funciona una vez de una regla que mantiene su comportamiento cuando cambia la tarea.</p>
+<p>La especificación contiene ahora:</p>
+<ul>
+<li><strong>siete propiedades formales</strong> que afectan a la estabilidad de las reglas;</li>
+<li><strong>seis modos de fallo</strong>;</li>
+<li><strong>un ciclo de transferencia de ocho movimientos</strong>;</li>
+<li><strong>un orden funcional de seis capas</strong>;</li>
+<li>y <strong>cinco estados de verificación</strong>.</li>
+</ul>
+<p>La distinción importante es que estas propiedades no describen el contenido de una instrucción.</p>
+<p>Describen su estructura.</p>
+<p>Una regla puede ser conceptualmente correcta y aun así degradarse porque está mal construida.</p>
+<p>Y puede pasar algo todavía más interesante:</p>
+<p>el modelo puede obedecer literalmente cada instrucción y aun así producir exactamente el resultado que el humano quería evitar.</p>
+<p>No tiene por qué haber desobediencia.</p>
+<p>Puede haber una <strong>especificación incompleta</strong>.</p>
+<p>La especificación interna sigue protegida.</p>
+<p>Lo que tiene que hacerse público son los datos necesarios para comprobar si funciona.</p>
+<h2>No todo cambio es coadaptación</h2>
+<p>También mantengo una separación terminológica estricta.</p>
+<p><strong>Aprendizaje humano.</strong> La persona cambia su forma de trabajar con el sistema.</p>
+<p><strong>Personalización del sistema.</strong> El comportamiento observable del sistema cambia mediante memoria, contexto, instrucciones acumuladas u otros mecanismos disponibles.</p>
+<p><strong>Adaptación bidireccional.</strong> Hay cambios observables en los dos sentidos: humano → IA e IA → humano.</p>
+<p><strong>Coadaptación.</strong> Los cambios en un lado modifican de forma recurrente el comportamiento posterior del otro, y esa relación se sostiene a lo largo del tiempo.</p>
+<p><strong>Acoplamiento cognitivo.</strong> Un fenómeno distinto, que exige otra evidencia.</p>
+<p>No uso estos términos como sinónimos.</p>
+<p>Que una IA recuerde cómo trabaja alguien no demuestra coadaptación.</p>
+<p>Que una persona mejore sus instrucciones, tampoco.</p>
+<p>Ni siquiera los cambios observables en las dos direcciones bastan por sí solos.</p>
+<p>La coadaptación exige contraste.</p>
+<p>La misma persona. Tareas comparables. Entorno desarrollado frente a instancia limpia. Transferencia. Persistencia. Variación de contexto.</p>
+<p>Solo así se puede determinar qué pertenece al humano, qué pertenece a la personalización del sistema y qué surge específicamente de la relación que se ha desarrollado entre ellos.</p>
+<h2>Lo que puedo afirmar ahora</h2>
+<p>Doce días no justifican cualquier conclusión.</p>
+<p>Todavía no hay una condición de control completa que nos diga cómo habría evolucionado la misma persona, con las mismas horas y los mismos problemas, sin dirección.</p>
+<p>El participante aporta además su propia capacidad profesional, su experiencia de negocio, su criterio previo y muchas horas de trabajo intensivo.</p>
+<p>Todo eso forma parte del caso.</p>
+<p>No debe desaparecer del análisis para que el efecto parezca mayor.</p>
+<p>Lo que sí existe es un desarrollo operativo observable.</p>
+<p>Y hay una correspondencia temporal entre las capacidades que trabajamos deliberadamente y comportamientos que empiezan a aparecer con autonomía creciente.</p>
+<p>También hay una adaptación observable en el comportamiento del sistema hacia ese usuario.</p>
+<p>Eso basta para investigar.</p>
+<p>No basta para exagerar.</p>
+<p>No afirmo:</p>
+<ul>
+<li>modificación de los pesos del modelo;</li>
+<li>reentrenamiento individual;</li>
+<li>comprensión por parte del sistema;</li>
+<li>acoplamiento cognitivo;</li>
+<li>generalización universal del método;</li>
+<li>ni causalidad demostrada a partir de un solo caso.</li>
+</ul>
+<p>La afirmación tiene que tener exactamente el tamaño de la evidencia.</p>
+<h2>La señal que estoy esperando</h2>
+<p>Hay un punto concreto que marcará otro estado del proceso.</p>
+<p>Cuando él haga por su cuenta algo que al principio necesitaba mi intervención.</p>
+<p>Cuando detecte una deriva antes de que yo la señale.</p>
+<p>Cuando recupere él mismo el modelo.</p>
+<p>Cuando diseñe una comprobación sin que yo la proponga.</p>
+<p>Cuando anticipe un fallo.</p>
+<p>Cuando defina la estrategia de interacción antes de que yo la explique.</p>
+<p>Ese momento importa porque ya no estaríamos observando solo ejecución dirigida.</p>
+<p>Empezaríamos a observar <strong>transferencia del control</strong>.</p>
+<p>Y después habrá que comprobar algo todavía más difícil:</p>
+<p>si ese comportamiento se mantiene cuando cambia la tarea, cuando cambia el ámbito, cuando yo no estoy y cuando cambia el propio modelo.</p>
+<h2>Ahora, los datos</h2>
+<p>En los próximos días publicaré también <strong>métricas, evolución temporal y datos observables del caso</strong>.</p>
+<p>Porque una afirmación, por precisa que sea, no basta.</p>
+<p>Si queremos hablar en serio de aprendizaje acelerado, autonomía, control operativo, reducción de la intervención, recuperación del modelo, compresión de las instrucciones, transferencia o coadaptación, necesitamos poder responder con datos.</p>
+<p>Qué se midió. Cuándo. Cuál era el punto de partida. Qué cambió. Cuánto cambió. Qué sigue necesitando apoyo. Cuántas intervenciones hacen falta. Cuánto tarda la recuperación de una desviación. Cómo disminuye la longitud de las instrucciones. Qué capacidades aparecen sin dirección. Qué persiste cuando cambia la tarea. Y qué evidencia respalda cada afirmación.</p>
+<p>La descripción permite formular el fenómeno.</p>
+<p><strong>La medición determinará hasta dónde podemos afirmarlo.</strong></p>
+<h2>Dos depósitos</h2>
+<p>He depositado dos especificaciones relacionadas con este trabajo.</p>
+<p><strong>Cómo se mide el desarrollo:</strong> <a href="https://doi.org/10.5281/zenodo.21923548" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.21923548</a></p>
+<p><strong>Cómo se transfiere el criterio:</strong> <a href="https://doi.org/10.5281/zenodo.21924334" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.21924334</a></p>
+<p>Los registros son públicos.</p>
+<p>Los archivos siguen restringidos.</p>
+<p>No son publicaciones científicas.</p>
+<p>Son depósitos de autoría y fecha.</p>
+<p>La elección es deliberada.</p>
+<p>El instrumento de medición y la especificación interna del método forman parte del trabajo que mantengo protegido.</p>
+<p>La evidencia, en cambio, tiene que estar abierta a evaluación.</p>
+<h2>El problema que queda</h2>
+<p>Hoy, el método todavía depende de una persona capaz de ejercer la dirección.</p>
+<p>Observar. Interpretar. Intervenir en el momento justo. Recuperar el modelo. Explicar por qué. Y devolver el control.</p>
+<p>Eso funciona uno a uno.</p>
+<p>Pero todavía no resuelve el problema siguiente.</p>
+<p><strong>¿Puede esa dirección convertirse en una estructura transferible?</strong></p>
+<p>No simplemente escribir qué hacer.</p>
+<p>Sino representar la jerarquía, el propósito, el criterio, los límites, las dependencias, las prioridades, las excepciones, la validación y las relaciones entre todos ellos.</p>
+<p>Una representación capaz de conservar una estructura de razonamiento sin necesitar permanentemente la presencia de la persona que la construyó.</p>
+<p>La analogía más cercana sigue siendo la notación musical.</p>
+<p>Antes de la notación, una composición dependía de que alguien la recordara, la interpretara y la enseñara directamente a otra persona.</p>
+<p>La partitura no sustituyó al músico.</p>
+<p>Hizo transportable una estructura.</p>
+<p>En IA ya tenemos lenguajes muy eficaces para expresar <strong>lo que queremos</strong>.</p>
+<p>Estamos bastante menos avanzados en representar <strong>el criterio con el que decidimos si lo que hemos obtenido funciona de verdad</strong>.</p>
+<p>Ese es el siguiente problema.</p>
+<p>Y es en lo que estoy trabajando ahora.</p>
+    </article>
+    <aside class="post-aside">
+      <div class="sub-box "><div class="k">Newsletter</div><h3>Suscríbete</h3><p>Recibe cada artículo nuevo de <em>From E™ — Signal Transmission</em> en tu correo.</p><a class="btn" href="https://www.linkedin.com/newsletters/from-e%E2%84%A2-%E2%80%94-signal-transmission-7428477734185644032/" target="_blank" rel="noopener">Suscribirme</a></div>
+      <div class="side-more"><div class="k">Más artículos</div><a class="side-item" href="/es/blog/entre-el-humano-y-la-ia-hay-un-espacio/"><img src="/assets/blog/entre-el-humano-y-la-ia-hay-un-espacio.jpg" alt="" loading="lazy"><span><small>29 de noviembre de 2026</small>Entre el humano y la IA hay un espacio</span></a><a class="side-item noimg" href="/es/blog/despues-de-la-frontera/"><span><small>28 de octubre de 2026</small>Después de la frontera</span></a><a class="side-item noimg" href="/es/blog/y-si-la-capacidad-de-gobernar-la-ia-ya-existe/"><span><small>20 de octubre de 2026</small>¿Y si la capacidad de gobernar la IA ya existe?</span></a><a class="side-item noimg" href="/es/blog/el-ensayo-clinico-de-una-arquitectura-de-gobernanza/"><span><small>25 de septiembre de 2026</small>El ensayo clínico de una arquitectura de gobernanza: resultados</span></a><a class="side-item noimg" href="/es/blog/agosto-2026-frome-one-caso-01/"><span><small>31 de agosto de 2026</small>Agosto de 2026. FromE - One, Caso 01</span></a><a class="side-item noimg" href="/es/blog/coadaptacion-ensayo-02-medir-una-coadaptacion/"><span><small>17 de agosto de 2026</small>Coadaptación · Ensayo 02: medir una coadaptación</span></a></div>
+    </aside>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <span>From E™ ONE · Private Professional Coadaptation Program</span>
+    <span>Directed by Esmeralda García · Human–AI Coadaptation Architect</span>
+    <span class="footer-contact"></span>
+  </div>
+</footer>
+<script src="/assets/site.js"></script>
+</body>
+</html>

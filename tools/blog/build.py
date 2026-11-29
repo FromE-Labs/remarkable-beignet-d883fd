@@ -71,7 +71,7 @@ def head(title, desc, url, og_type="article", extra="", image=""):
 def parse(p):
     raw = p.read_text()
     m = re.match(r"---\n(.*?)\n---\n(.*)", raw, re.S)
-    meta = dict(line.split(": ", 1) for line in m.group(1).splitlines())
+    meta = {k: v.strip().strip('"') for k, v in (line.split(": ", 1) for line in m.group(1).splitlines())}
     meta["slug"] = p.stem
     meta["html"] = markdown.markdown(m.group(2), extensions=["extra"])
     meta["html"] = re.sub(r'<a href="(https?://[^"]+)"', r'<a href="\1" target="_blank" rel="noopener"', meta["html"])
@@ -100,10 +100,10 @@ for p in posts:
     more = ""
     if others:
         items = "".join(
-            f'<a class="side-item" href="/es/blog/{o["slug"]}/">'
+            f'<a class="side-item{"" if o.get("image") else " noimg"}" href="/es/blog/{o["slug"]}/">'
             + (f'<img src="{o["image"]}" alt="" loading="lazy">' if o.get("image") else "")
             + f'<span><small>{fecha(o["date"])}</small>{html.escape(o["title"])}</span></a>'
-            for o in others)
+            for o in others[:6])
         more = f'<div class="side-more"><div class="k">Más artículos</div>{items}</div>'
     cover = (f'<figure class="wrap post-cover"><img src="{p["image"]}" alt="{html.escape(p["title"])}" width="1600" height="900"></figure>'
              if p.get("image") else "")
