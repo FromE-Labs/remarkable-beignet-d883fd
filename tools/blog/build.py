@@ -65,7 +65,10 @@ def head(title, desc, url, og_type="article", extra="", image=""):
   <meta property="og:url" content="{url}">
   <meta property="og:title" content="{t}">
   <meta property="og:description" content="{d}">
-{extra}  <link rel="stylesheet" href="/assets/site.css">
+{extra}  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/site.css">
 </head>
 """
 
