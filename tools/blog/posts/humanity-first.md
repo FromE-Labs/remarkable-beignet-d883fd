@@ -491,3 +491,5 @@ Y mientras aprendemos a compartir nuestro mundo con nuevas formas de inteligenci
 **[4]** Investigación sobre esfuerzo cognitivo, descarga cognitiva y redistribución del trabajo cognitivo durante el uso de IA generativa. PubMed Central.
 
 **[5]** Hutchins, E. (1995). *Cognition in the Wild*. MIT Press.
+
+Mantener la dirección mientras se coopera a fondo con la IA se trabaja sobre casos reales en la [consultoría de inteligencia artificial en Barcelona](https://frome-one.com/es/consultoria/) de From E™ ONE.

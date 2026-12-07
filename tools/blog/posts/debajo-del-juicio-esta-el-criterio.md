@@ -68,3 +68,5 @@ El próximo salto no consistirá solo en construir modelos más capaces. Consist
 La pregunta final no es si usas inteligencia artificial.
 
 **La pregunta es quién gobierna tu criterio cuando decides con ella.**
+
+Revisar quién controla el criterio cuando se decide con IA también está al alcance de una empresa pequeña: la [consultoría de IA para pymes](https://frome-one.com/es/consultoria/) de From E™ ONE empieza con una primera conversación gratuita de 15 minutos.

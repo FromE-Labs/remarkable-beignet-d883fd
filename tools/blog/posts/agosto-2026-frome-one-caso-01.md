@@ -282,3 +282,5 @@ El Caso 01 deja de ser solo un proceso de adquisición y se convierte en una obs
 La pregunta que abre septiembre ya no es cuánto ha aprendido el sujeto.
 
 Es cuánto de esa transformación es capaz de **retener, transferir, gobernar y ampliar cuando la inteligencia artificial deja de ser el objeto del entrenamiento y pasa a formar parte de su sistema operativo cotidiano.**
+
+<p>Esta lógica de intervención sustenta nuestros Agentes de Frontera: <a href="/es/agentes-de-frontera/">agentes de IA a medida para empresas</a> desplegados con límites declarados y supervisión humana.</p>
