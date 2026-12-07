@@ -123,3 +123,5 @@ Las preguntas abiertas definen los próximos cortes: qué se transfiere a ámbit
 Y hay un paso siguiente, que ejecutaré cuando yo decida, no antes: la integración controlada de módulos Open Core de From E™ sobre una coadaptación ya establecida. La pregunta deja de ser cómo evoluciona el sujeto y pasa a ser qué ocurre cuando se introduce una capa explícita de gobernanza sobre un sistema humano–modelo que ya ha desarrollado su propia estructura. El punto de partida no es cero: hay comportamiento estabilizado, restricciones, patrones de recuperación y un humano que detecta buena parte de los fallos por su cuenta. Introducir gobernanza en un sistema inmaduro y en uno ya coadaptado son experimentos distintos. Ese es el siguiente, y el corte del 17 de agosto queda fijado como su línea base.
 
 Porque la coadaptación no se demuestra narrando. Se demuestra dejando una trayectoria instrumentada. Y esa trayectoria se mide.
+
+<p>La medición verificable descrita en este ensayo forma parte de nuestra arquitectura de <a href="/es/agentes-de-frontera/">gobernanza de agentes de IA</a> en Agentes de Frontera.</p>

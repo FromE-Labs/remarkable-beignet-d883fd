@@ -522,3 +522,5 @@ Estamos bastante menos avanzados en representar **el criterio con el que decidim
 Ese es el siguiente problema.
 
 Y es en lo que estoy trabajando ahora.
+
+Si en tu empresa el problema es justo ese, saber cuándo un resultado de la IA sirve de verdad, se trabaja caso a caso en la [consultoría de inteligencia artificial para empresas](https://frome-one.com/es/consultoria/) de From E™ ONE.

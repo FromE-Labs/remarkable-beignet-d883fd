@@ -28,3 +28,5 @@ Tres grupos, como en medicina: control mínimo (sin tratamiento), placebo docume
 **Y hoy:** Ronda 4 en marcha. Mismo diseño, mismos instrumentos congelados, mismo juez ciego, réplica en Claude. El resultado se publicará favorable o desfavorable, como se publicó este.
 
 Paquete de datos verificable bajo solicitud.
+
+<p>En From E™ ONE llevamos estos principios de control operativo a producción a través de Agentes de Frontera: nuestro servicio de <a href="/es/agentes-de-frontera/">desarrollo de agentes de inteligencia artificial para empresas</a>.</p>

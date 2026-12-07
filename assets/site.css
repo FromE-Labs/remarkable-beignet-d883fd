@@ -367,6 +367,8 @@ select{appearance:auto;-webkit-appearance:auto;background-image:none;text-overfl
 .blog-list{padding:44px 0 80px}
 .blog-grid,.post-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;align-items:start}
 .post-wrap{max-width:1000px}
+.post-head .post-wrap{max-width:none}
+.post-head .post-wrap>*{max-width:1000px}
 .post-head{padding:56px 0 28px}
 .post-back{display:inline-block;margin-bottom:20px;color:var(--muted);font-size:14px}
 .post-back:hover{color:var(--accent)}

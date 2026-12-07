@@ -79,8 +79,15 @@ def parse(p):
     meta = {k: v.strip().strip('"') for k, v in (line.split(": ", 1) for line in m.group(1).splitlines())}
     meta["slug"] = p.stem
     meta["html"] = markdown.markdown(m.group(2), extensions=["extra"])
-    meta["html"] = re.sub(r'<a href="(https?://[^"]+)"', r'<a href="\1" target="_blank" rel="noopener"', meta["html"])
+    # Los enlaces externos se abren en pestaña nueva; los de la propia web, no.
+    meta["html"] = re.sub(r'<a href="(https?://(?!frome-one\.com/)[^"]+)"', r'<a href="\1" target="_blank" rel="noopener"', meta["html"])
     return meta
+
+
+def sidecar(slug, kind):
+    """Bloque HTML opcional de un artículo: posts/<slug>.<kind>.html. Vacío si no existe."""
+    f = SRC / f"{slug}.{kind}.html"
+    return f.read_text().rstrip("\n") + "\n" if f.exists() else ""
 
 
 posts = sorted((parse(p) for p in SRC.glob("*.md")), key=lambda x: x["date"], reverse=True)
@@ -112,13 +119,17 @@ for p in posts:
         more = f'<div class="side-more"><div class="k">Más artículos</div>{items}</div>'
     cover = (f'<figure class="wrap post-cover"><img src="{p["image"]}" alt="{html.escape(p["title"])}" width="1600" height="900"></figure>'
              if p.get("image") else "")
+    # Segunda línea del título (<slug>.h1.html) y bloque tras el artículo (<slug>.after.html), si existen.
+    h1_extra = sidecar(p["slug"], "h1")
+    h1_extra = "\n" + h1_extra if h1_extra else ""
+    after = sidecar(p["slug"], "after")
     page = head(f"{p['title']} — Esmeralda García", p["description"], url, extra=extra, image=p.get("image", "")) + body_open + f"""
 
 <header class="post-head">
   <div class="wrap post-wrap">
     <a class="post-back" href="/es/blog/">← Blog</a>
     <div class="eyebrow">{fecha(p['date'])} · Esmeralda García</div>
-    <h1 class="post-title">{html.escape(p['title'])}</h1>
+    <h1 class="post-title">{html.escape(p['title'])}{h1_extra}</h1>
     <p class="post-sub">{html.escape(p.get('subtitle', ''))}</p>
     {orig}
   </div>
@@ -135,7 +146,7 @@ for p in posts:
       {more}
     </aside>
   </div>
-</main>
+{after}</main>
 
 """ + footer
     d = out / p["slug"]
