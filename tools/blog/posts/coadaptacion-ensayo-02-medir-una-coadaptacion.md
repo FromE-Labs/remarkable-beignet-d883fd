@@ -5,7 +5,7 @@ date: 2026-08-17
 original: https://www.linkedin.com/pulse/coadaptation-essay-02-measuring-esmeralda-garc%C3%ADa-xjjce/
 original_title: "Coadaptation · Essay 02: Measuring a Coadaptation"
 image: /assets/blog/coadaptacion-ensayo-02-medir-una-coadaptacion.jpg
-description: La coadaptación no se demuestra narrando una trayectoria, sino dejándola instrumentada. Diecisiete días de un caso dirigido, perturbado y medido.
+description: Dirección de comportamiento de modelos de IA y supervisión humana de sistemas autónomos: medición real de 17 días construyendo un sistema operativo interno con IA.
 ---
 
 El 1 de agosto de 2026 empecé a trabajar con un sujeto cuyo punto de partida era analógico: sin práctica técnica, sin uso operativo previo de modelos de lenguaje, con un historial de interacción reducido al consumo: pregunta y aceptación del resultado, sin dirección, sin verificación, sin restricciones. Diecisiete días después dirigía la construcción de un sistema operativo interno para su empresa, fijaba versiones canónicas y detectaba las desviaciones del modelo respecto al objetivo antes de que yo tuviera que señalarlas.
@@ -124,4 +124,4 @@ Y hay un paso siguiente, que ejecutaré cuando yo decida, no antes: la integraci
 
 Porque la coadaptación no se demuestra narrando. Se demuestra dejando una trayectoria instrumentada. Y esa trayectoria se mide.
 
-<p>La medición verificable descrita en este ensayo forma parte de nuestra arquitectura de <a href="/es/agentes-de-frontera/">gobernanza de agentes de IA</a> en Agentes de Frontera.</p>
+<p>La dirección en tiempo real, la prevención de deriva y la instrumentación descritas en este ensayo sustentan nuestra arquitectura de <a href="/es/agentes-de-frontera/">gobernanza y automatización con agentes de IA para empresas</a> en Agentes de Frontera.</p>

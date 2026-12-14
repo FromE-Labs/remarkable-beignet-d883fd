@@ -5,7 +5,7 @@ date: 2026-08-31
 original: https://www.linkedin.com/pulse/august-2026-frome-one-case-01-closing-first-phase-adoption-garc%C3%ADa-qjrie/
 original_title: August 2026 — FromE - One Case 01
 image: /assets/blog/agosto-2026-frome-one-caso-01.jpg
-description: En 90 horas de entrenamiento dirigido, un empresario pasó de 18,2 a 73,6 sobre 100 en índice operativo. Mediciones y conclusiones de la primera fase.
+description: Caso real de adopción de inteligencia artificial en empresas y dirección de sistemas agénticos: paso de 18,2 a 73,6/100 en 90 horas de inmersión operativa dirigida.
 ---
 
 ## Resumen y conclusión
@@ -283,4 +283,4 @@ La pregunta que abre septiembre ya no es cuánto ha aprendido el sujeto.
 
 Es cuánto de esa transformación es capaz de **retener, transferir, gobernar y ampliar cuando la inteligencia artificial deja de ser el objeto del entrenamiento y pasa a formar parte de su sistema operativo cotidiano.**
 
-<p>Esta lógica de intervención sustenta nuestros Agentes de Frontera: <a href="/es/agentes-de-frontera/">agentes de IA a medida para empresas</a> desplegados con límites declarados y supervisión humana.</p>
+<p>Esta secuencia real —del agente controlado a la automatización supervisada en producción— es la base de Agentes de Frontera: nuestro servicio de <a href="/es/agentes-de-frontera/">implementación y desarrollo de agentes autónomos de IA para empresas</a>, online y presencial en toda España, con formación directa a quien los gobierna.</p>

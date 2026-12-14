@@ -5,7 +5,7 @@ original: https://www.linkedin.com/pulse/el-ensayo-cl%C3%ADnico-de-una-arquitect
 original_title: El ensayo clínico de una arquitectura de gobernanza — Resultados
 original_lang: español
 image: /assets/blog/el-ensayo-clinico-de-una-arquitectura-de-gobernanza.jpg
-description: Experimento preregistrado, instrumentos congelados por hash, juez ciego y 910 sesiones. Control, placebo y From E. Incluidos los resultados desfavorables.
+description: Gobernanza de IA y control de agentes autónomos: experimento preregistrado (910 sesiones, juez ciego) sobre fiabilidad, límites operativos e integridad de datos en modelos de lenguaje.
 ---
 
 Publiqué el experimento completo de From E: preregistrado, instrumentos congelados por hash, juez ciego, 910 sesiones. Incluidos los resultados desfavorables.
@@ -29,4 +29,4 @@ Tres grupos, como en medicina: control mínimo (sin tratamiento), placebo docume
 
 Paquete de datos verificable bajo solicitud.
 
-<p>En From E™ ONE llevamos estos principios de control operativo a producción a través de Agentes de Frontera: nuestro servicio de <a href="/es/agentes-de-frontera/">desarrollo de agentes de inteligencia artificial para empresas</a>.</p>
+<p>En From E™ ONE aplicamos esta arquitectura verificada de gobernanza de IA y control de alucinaciones y deriva al <a href="/es/agentes-de-frontera/">desarrollo de agentes de inteligencia artificial a medida para empresas</a>, mediante Agentes de Frontera con límites operativos declarados y supervisión humana.</p>
