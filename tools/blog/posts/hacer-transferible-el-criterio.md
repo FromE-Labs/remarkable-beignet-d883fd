@@ -5,7 +5,7 @@ date: 2026-08-13
 original: https://www.linkedin.com/pulse/making-criterion-transferable-esmeralda-garc%C3%ADa-bssce/
 original_title: Making Criterion Transferable
 image: /assets/blog/hacer-transferible-el-criterio.jpg
-description: La intención se puede explicar. El criterio tiene que sobrevivir a la ejecución. Doce días de entrenamiento dirigido con un empresario sin experiencia previa en IA.
+description: Cómo aprende un empresario sin experiencia a dirigir la inteligencia artificial con criterio propio: doce días de trabajo uno a uno, con sus datos. La intención se puede explicar; el criterio tiene que sobrevivir a la ejecución.
 ---
 
 El conocimiento se puede documentar.
