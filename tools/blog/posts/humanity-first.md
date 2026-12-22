@@ -5,7 +5,7 @@ date: 2026-08-10
 original: https://www.linkedin.com/pulse/humanity-first-esmeralda-garc%C3%ADa-r8ame/
 original_title: Humanity First
 image: /assets/blog/humanity-first.jpg
-description: Podemos cooperar a fondo con la IA sin cederle la dirección. La inteligencia se puede distribuir; la responsabilidad, no.
+description: Inteligencia artificial centrada en las personas: se puede cooperar a fondo con la IA sin cederle la dirección. La inteligencia se puede distribuir; la responsabilidad, no.
 ---
 
 Los dos primeros artículos de esta serie partían de una pregunta relativamente sencilla: **¿pueden un humano y una inteligencia artificial acoplarse cognitivamente?**
